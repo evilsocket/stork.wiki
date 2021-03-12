@@ -26,6 +26,10 @@ Read the version from the specified file and sets `$<VAR_NAME>`.
 
 Ask the user for a new version, updates `$VERSION` and `$VERSION_FILE` with the new value.
 
+`version:from_git`
+
+Initialize `$VERSION` with the current git tag.
+
 ### Git
 
 `git:create_tag $VERSION` or `git:create_tag "<VERSION>"`
