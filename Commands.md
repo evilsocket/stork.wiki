@@ -32,6 +32,10 @@ Initialize `$VERSION` with the current git tag.
 
 ### Git
 
+`git:changelog`
+
+Print a markdown changelog with the changes from the current tag.
+
 `git:create_tag $VERSION` or `git:create_tag "<VERSION>"`
 
 Create and push a new git tag.
