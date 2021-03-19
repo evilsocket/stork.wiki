@@ -1,5 +1,23 @@
 ## Commands
 
+### Error
+
+`on_error:abort`
+
+Stop executing the script if an error occurs. This is the default behaviour.
+
+`on_error:continue`
+
+Report when errors occur but continue the script execution.
+
+`on_error:suppress`
+
+Do not report errors and continue the script execution.
+
+`on_error:log "<FILE NAME>"`
+
+Report when errors occur and log them to `FILE NAME`, but continue the script execution.
+
 ### Shell
 
 `shell:do "<COMMAND>"`
